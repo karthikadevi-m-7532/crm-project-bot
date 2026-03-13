@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Sheets</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+</head>
+<body>
+    <div class="sheet-container">
+        <header class="header">
+            <a href="index.html" class="back-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"/>
+                    <polyline points="12 19 5 12 12 5"/>
+                </svg>
+                Back to Dashboard
+            </a>
+            <h1 id="productTitle">Product Name</h1>
+        </header>
+        
+        <nav class="tabs-nav">
+            <button class="tab-btn active" data-tab="live">Live Pages</button>
+            <button class="tab-btn" data-tab="redirected">Redirected Pages</button>
+            <button class="tab-btn" data-tab="webform">Webform Pages</button>
+            <button class="tab-btn" data-tab="lp">LP Pages</button>
+        </nav>
+        
+        <main class="sheet-content">
+            <!-- Live Pages Tab -->
+            <div class="tab-panel active" id="live-panel">
+                <div class="sheet-header">
+                    <h2>Live Pages</h2>
+                    <span class="count" id="live-count">0 pages</span>
+                </div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Page URL</th>
+                            <th>Developer</th>
+                            <th>Designer</th>
+                            <th>Marketer</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
+                    <tbody id="live-table">
+                        <!-- Data will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Redirected Pages Tab -->
+            <div class="tab-panel" id="redirected-panel">
+                <div class="sheet-header">
+                    <h2>Redirected Pages</h2>
+                    <span class="count" id="redirected-count">0 pages</span>
+                </div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Page URL</th>
+                            <th>Developer</th>
+                            <th>Designer</th>
+                            <th>Marketer</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
+                    <tbody id="redirected-table">
+                        <!-- Data will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Webform Pages Tab -->
+            <div class="tab-panel" id="webform-panel">
+                <div class="sheet-header">
+                    <h2>Webform Pages</h2>
+                    <span class="count" id="webform-count">0 pages</span>
+                </div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Page URL</th>
+                            <th>Developer</th>
+                            <th>Designer</th>
+                            <th>Marketer</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
+                    <tbody id="webform-table">
+                        <!-- Data will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- LP Pages Tab -->
+            <div class="tab-panel" id="lp-panel">
+                <div class="sheet-header">
+                    <h2>LP Pages</h2>
+                    <span class="count" id="lp-count">0 pages</span>
+                </div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Page URL</th>
+                            <th>Developer</th>
+                            <th>Designer</th>
+                            <th>Marketer</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lp-table">
+                        <!-- Data will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    
+    <script src="js/app.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script>
+        // Initialize the product sheets page
+        document.addEventListener('DOMContentLoaded', function() {
+            initProductPage();
+        });
+    </script>
+</body>
+</html>
